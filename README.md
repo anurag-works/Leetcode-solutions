@@ -7,6 +7,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/anurag-works/Leetcode-solutions/tree/main/0001-two-sum/) | Easy |
+| [0036-valid-sudoku](https://github.com/anurag-works/Leetcode-solutions/tree/main/0036-valid-sudoku/) | Medium |
 | [0283-move-zeroes](https://github.com/anurag-works/Leetcode-solutions/tree/main/0283-move-zeroes/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
@@ -16,4 +17,9 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/anurag-works/Leetcode-solutions/tree/main/0001-two-sum/) | Easy |
+| [0036-valid-sudoku](https://github.com/anurag-works/Leetcode-solutions/tree/main/0036-valid-sudoku/) | Medium |
+## Matrix
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0036-valid-sudoku](https://github.com/anurag-works/Leetcode-solutions/tree/main/0036-valid-sudoku/) | Medium |
 <!---LeetCode Topics End-->
