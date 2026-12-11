@@ -10,6 +10,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0036-valid-sudoku](https://github.com/anurag-works/Leetcode-solutions/tree/main/0036-valid-sudoku/) | Medium |
 | [0048-rotate-image](https://github.com/anurag-works/Leetcode-solutions/tree/main/0048-rotate-image/) | Medium |
 | [0283-move-zeroes](https://github.com/anurag-works/Leetcode-solutions/tree/main/0283-move-zeroes/) | Easy |
+| [0485-max-consecutive-ones](https://github.com/anurag-works/Leetcode-solutions/tree/main/0485-max-consecutive-ones/) | Easy |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/anurag-works/Leetcode-solutions/tree/main/1299-replace-elements-with-greatest-element-on-right-side/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
