@@ -11,6 +11,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0048-rotate-image](https://github.com/anurag-works/Leetcode-solutions/tree/main/0048-rotate-image/) | Medium |
 | [0283-move-zeroes](https://github.com/anurag-works/Leetcode-solutions/tree/main/0283-move-zeroes/) | Easy |
 | [0485-max-consecutive-ones](https://github.com/anurag-works/Leetcode-solutions/tree/main/0485-max-consecutive-ones/) | Easy |
+| [1295-find-numbers-with-even-number-of-digits](https://github.com/anurag-works/Leetcode-solutions/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/anurag-works/Leetcode-solutions/tree/main/1299-replace-elements-with-greatest-element-on-right-side/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
@@ -35,4 +36,5 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0048-rotate-image](https://github.com/anurag-works/Leetcode-solutions/tree/main/0048-rotate-image/) | Medium |
+| [1295-find-numbers-with-even-number-of-digits](https://github.com/anurag-works/Leetcode-solutions/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
 <!---LeetCode Topics End-->
