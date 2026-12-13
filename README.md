@@ -37,6 +37,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1844-replace-all-digits-with-characters](https://github.com/anurag-works/Leetcode-solutions/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [3884-first-matching-character-from-both-ends](https://github.com/anurag-works/Leetcode-solutions/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Math
 | Problem Name | Difficulty |
