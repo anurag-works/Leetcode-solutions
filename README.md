@@ -14,6 +14,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0088-merge-sorted-array](https://github.com/anurag-works/Leetcode-solutions/tree/main/0088-merge-sorted-array/) | Easy |
 | [0283-move-zeroes](https://github.com/anurag-works/Leetcode-solutions/tree/main/0283-move-zeroes/) | Easy |
 | [0485-max-consecutive-ones](https://github.com/anurag-works/Leetcode-solutions/tree/main/0485-max-consecutive-ones/) | Easy |
+| [0905-sort-array-by-parity](https://github.com/anurag-works/Leetcode-solutions/tree/main/0905-sort-array-by-parity/) | Easy |
 | [0941-valid-mountain-array](https://github.com/anurag-works/Leetcode-solutions/tree/main/0941-valid-mountain-array/) | Easy |
 | [0977-squares-of-a-sorted-array](https://github.com/anurag-works/Leetcode-solutions/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [1089-duplicate-zeros](https://github.com/anurag-works/Leetcode-solutions/tree/main/1089-duplicate-zeros/) | Easy |
@@ -27,6 +28,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0027-remove-element](https://github.com/anurag-works/Leetcode-solutions/tree/main/0027-remove-element/) | Easy |
 | [0088-merge-sorted-array](https://github.com/anurag-works/Leetcode-solutions/tree/main/0088-merge-sorted-array/) | Easy |
 | [0283-move-zeroes](https://github.com/anurag-works/Leetcode-solutions/tree/main/0283-move-zeroes/) | Easy |
+| [0905-sort-array-by-parity](https://github.com/anurag-works/Leetcode-solutions/tree/main/0905-sort-array-by-parity/) | Easy |
 | [0977-squares-of-a-sorted-array](https://github.com/anurag-works/Leetcode-solutions/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [1089-duplicate-zeros](https://github.com/anurag-works/Leetcode-solutions/tree/main/1089-duplicate-zeros/) | Easy |
 | [1346-check-if-n-and-its-double-exist](https://github.com/anurag-works/Leetcode-solutions/tree/main/1346-check-if-n-and-its-double-exist/) | Easy |
@@ -56,6 +58,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0088-merge-sorted-array](https://github.com/anurag-works/Leetcode-solutions/tree/main/0088-merge-sorted-array/) | Easy |
+| [0905-sort-array-by-parity](https://github.com/anurag-works/Leetcode-solutions/tree/main/0905-sort-array-by-parity/) | Easy |
 | [0977-squares-of-a-sorted-array](https://github.com/anurag-works/Leetcode-solutions/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [1346-check-if-n-and-its-double-exist](https://github.com/anurag-works/Leetcode-solutions/tree/main/1346-check-if-n-and-its-double-exist/) | Easy |
 ## Binary Search
