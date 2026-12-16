@@ -78,6 +78,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Database
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1204-last-person-to-fit-in-the-bus](https://github.com/anurag-works/Leetcode-solutions/tree/main/1204-last-person-to-fit-in-the-bus/) | Medium |
 | [1731-the-number-of-employees-which-report-to-each-employee](https://github.com/anurag-works/Leetcode-solutions/tree/main/1731-the-number-of-employees-which-report-to-each-employee/) | Easy |
 | [1907-count-salary-categories](https://github.com/anurag-works/Leetcode-solutions/tree/main/1907-count-salary-categories/) | Medium |
 <!---LeetCode Topics End-->
