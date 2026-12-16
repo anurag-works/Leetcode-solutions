@@ -78,6 +78,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Database
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1164-product-price-at-a-given-date](https://github.com/anurag-works/Leetcode-solutions/tree/main/1164-product-price-at-a-given-date/) | Medium |
 | [1204-last-person-to-fit-in-the-bus](https://github.com/anurag-works/Leetcode-solutions/tree/main/1204-last-person-to-fit-in-the-bus/) | Medium |
 | [1731-the-number-of-employees-which-report-to-each-employee](https://github.com/anurag-works/Leetcode-solutions/tree/main/1731-the-number-of-employees-which-report-to-each-employee/) | Easy |
 | [1789-primary-department-for-each-employee](https://github.com/anurag-works/Leetcode-solutions/tree/main/1789-primary-department-for-each-employee/) | Easy |
