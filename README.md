@@ -80,6 +80,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [1164-product-price-at-a-given-date](https://github.com/anurag-works/Leetcode-solutions/tree/main/1164-product-price-at-a-given-date/) | Medium |
 | [1204-last-person-to-fit-in-the-bus](https://github.com/anurag-works/Leetcode-solutions/tree/main/1204-last-person-to-fit-in-the-bus/) | Medium |
+| [1327-list-the-products-ordered-in-a-period](https://github.com/anurag-works/Leetcode-solutions/tree/main/1327-list-the-products-ordered-in-a-period/) | Easy |
 | [1517-find-users-with-valid-e-mails](https://github.com/anurag-works/Leetcode-solutions/tree/main/1517-find-users-with-valid-e-mails/) | Easy |
 | [1527-patients-with-a-condition](https://github.com/anurag-works/Leetcode-solutions/tree/main/1527-patients-with-a-condition/) | Easy |
 | [1667-fix-names-in-a-table](https://github.com/anurag-works/Leetcode-solutions/tree/main/1667-fix-names-in-a-table/) | Easy |
