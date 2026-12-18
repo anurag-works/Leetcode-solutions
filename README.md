@@ -78,6 +78,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Database
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0176-second-highest-salary](https://github.com/anurag-works/Leetcode-solutions/tree/main/0176-second-highest-salary/) | Medium |
 | [0196-delete-duplicate-emails](https://github.com/anurag-works/Leetcode-solutions/tree/main/0196-delete-duplicate-emails/) | Easy |
 | [1164-product-price-at-a-given-date](https://github.com/anurag-works/Leetcode-solutions/tree/main/1164-product-price-at-a-given-date/) | Medium |
 | [1204-last-person-to-fit-in-the-bus](https://github.com/anurag-works/Leetcode-solutions/tree/main/1204-last-person-to-fit-in-the-bus/) | Medium |
