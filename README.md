@@ -81,6 +81,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0176-second-highest-salary](https://github.com/anurag-works/Leetcode-solutions/tree/main/0176-second-highest-salary/) | Medium |
 | [0180-consecutive-numbers](https://github.com/anurag-works/Leetcode-solutions/tree/main/0180-consecutive-numbers/) | Medium |
 | [0196-delete-duplicate-emails](https://github.com/anurag-works/Leetcode-solutions/tree/main/0196-delete-duplicate-emails/) | Easy |
+| [0585-investments-in-2016](https://github.com/anurag-works/Leetcode-solutions/tree/main/0585-investments-in-2016/) | Medium |
 | [0596-classes-with-at-least-5-students](https://github.com/anurag-works/Leetcode-solutions/tree/main/0596-classes-with-at-least-5-students/) | Easy |
 | [0602-friend-requests-ii-who-has-the-most-friends](https://github.com/anurag-works/Leetcode-solutions/tree/main/0602-friend-requests-ii-who-has-the-most-friends/) | Medium |
 | [0619-biggest-single-number](https://github.com/anurag-works/Leetcode-solutions/tree/main/0619-biggest-single-number/) | Easy |
