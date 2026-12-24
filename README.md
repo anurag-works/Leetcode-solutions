@@ -14,6 +14,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0088-merge-sorted-array](https://github.com/anurag-works/Leetcode-solutions/tree/main/0088-merge-sorted-array/) | Easy |
 | [0283-move-zeroes](https://github.com/anurag-works/Leetcode-solutions/tree/main/0283-move-zeroes/) | Easy |
 | [0485-max-consecutive-ones](https://github.com/anurag-works/Leetcode-solutions/tree/main/0485-max-consecutive-ones/) | Easy |
+| [0704-binary-search](https://github.com/anurag-works/Leetcode-solutions/tree/main/0704-binary-search/) | Easy |
 | [0905-sort-array-by-parity](https://github.com/anurag-works/Leetcode-solutions/tree/main/0905-sort-array-by-parity/) | Easy |
 | [0941-valid-mountain-array](https://github.com/anurag-works/Leetcode-solutions/tree/main/0941-valid-mountain-array/) | Easy |
 | [0977-squares-of-a-sorted-array](https://github.com/anurag-works/Leetcode-solutions/tree/main/0977-squares-of-a-sorted-array/) | Easy |
@@ -66,6 +67,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0704-binary-search](https://github.com/anurag-works/Leetcode-solutions/tree/main/0704-binary-search/) | Easy |
 | [1346-check-if-n-and-its-double-exist](https://github.com/anurag-works/Leetcode-solutions/tree/main/1346-check-if-n-and-its-double-exist/) | Easy |
 ## Counting Sort
 | Problem Name | Difficulty |
