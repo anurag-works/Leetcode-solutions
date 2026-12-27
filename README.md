@@ -53,11 +53,13 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [1844-replace-all-digits-with-characters](https://github.com/anurag-works/Leetcode-solutions/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [3884-first-matching-character-from-both-ends](https://github.com/anurag-works/Leetcode-solutions/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
+| [3894-traffic-signal-color](https://github.com/anurag-works/Leetcode-solutions/tree/main/3894-traffic-signal-color/) | Easy |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0048-rotate-image](https://github.com/anurag-works/Leetcode-solutions/tree/main/0048-rotate-image/) | Medium |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/anurag-works/Leetcode-solutions/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
+| [3894-traffic-signal-color](https://github.com/anurag-works/Leetcode-solutions/tree/main/3894-traffic-signal-color/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -113,4 +115,5 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3842-toggle-light-bulbs](https://github.com/anurag-works/Leetcode-solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
+| [3894-traffic-signal-color](https://github.com/anurag-works/Leetcode-solutions/tree/main/3894-traffic-signal-color/) | Easy |
 <!---LeetCode Topics End-->
