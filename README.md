@@ -23,6 +23,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/anurag-works/Leetcode-solutions/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/anurag-works/Leetcode-solutions/tree/main/1299-replace-elements-with-greatest-element-on-right-side/) | Easy |
 | [1346-check-if-n-and-its-double-exist](https://github.com/anurag-works/Leetcode-solutions/tree/main/1346-check-if-n-and-its-double-exist/) | Easy |
+| [2053-kth-distinct-string-in-an-array](https://github.com/anurag-works/Leetcode-solutions/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [3842-toggle-light-bulbs](https://github.com/anurag-works/Leetcode-solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
@@ -42,6 +43,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0001-two-sum](https://github.com/anurag-works/Leetcode-solutions/tree/main/0001-two-sum/) | Easy |
 | [0036-valid-sudoku](https://github.com/anurag-works/Leetcode-solutions/tree/main/0036-valid-sudoku/) | Medium |
 | [1346-check-if-n-and-its-double-exist](https://github.com/anurag-works/Leetcode-solutions/tree/main/1346-check-if-n-and-its-double-exist/) | Easy |
+| [2053-kth-distinct-string-in-an-array](https://github.com/anurag-works/Leetcode-solutions/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [3842-toggle-light-bulbs](https://github.com/anurag-works/Leetcode-solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Matrix
 | Problem Name | Difficulty |
@@ -52,6 +54,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1844-replace-all-digits-with-characters](https://github.com/anurag-works/Leetcode-solutions/tree/main/1844-replace-all-digits-with-characters/) | Easy |
+| [2053-kth-distinct-string-in-an-array](https://github.com/anurag-works/Leetcode-solutions/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [3884-first-matching-character-from-both-ends](https://github.com/anurag-works/Leetcode-solutions/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 | [3894-traffic-signal-color](https://github.com/anurag-works/Leetcode-solutions/tree/main/3894-traffic-signal-color/) | Easy |
 ## Math
@@ -78,6 +81,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1051-height-checker](https://github.com/anurag-works/Leetcode-solutions/tree/main/1051-height-checker/) | Easy |
+| [2053-kth-distinct-string-in-an-array](https://github.com/anurag-works/Leetcode-solutions/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 ## Bubble Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
