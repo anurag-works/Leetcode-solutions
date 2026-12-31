@@ -12,6 +12,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0036-valid-sudoku](https://github.com/anurag-works/Leetcode-solutions/tree/main/0036-valid-sudoku/) | Medium |
 | [0048-rotate-image](https://github.com/anurag-works/Leetcode-solutions/tree/main/0048-rotate-image/) | Medium |
 | [0088-merge-sorted-array](https://github.com/anurag-works/Leetcode-solutions/tree/main/0088-merge-sorted-array/) | Easy |
+| [0152-maximum-product-subarray](https://github.com/anurag-works/Leetcode-solutions/tree/main/0152-maximum-product-subarray/) | Medium |
 | [0283-move-zeroes](https://github.com/anurag-works/Leetcode-solutions/tree/main/0283-move-zeroes/) | Easy |
 | [0485-max-consecutive-ones](https://github.com/anurag-works/Leetcode-solutions/tree/main/0485-max-consecutive-ones/) | Easy |
 | [0704-binary-search](https://github.com/anurag-works/Leetcode-solutions/tree/main/0704-binary-search/) | Easy |
@@ -128,4 +129,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1791-find-center-of-star-graph](https://github.com/anurag-works/Leetcode-solutions/tree/main/1791-find-center-of-star-graph/) | Easy |
+## Dynamic Programming
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0152-maximum-product-subarray](https://github.com/anurag-works/Leetcode-solutions/tree/main/0152-maximum-product-subarray/) | Medium |
 <!---LeetCode Topics End-->
