@@ -123,6 +123,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1757-recyclable-and-low-fat-products](https://github.com/anurag-works/Leetcode-solutions/tree/main/1757-recyclable-and-low-fat-products/) | Easy |
 | [1789-primary-department-for-each-employee](https://github.com/anurag-works/Leetcode-solutions/tree/main/1789-primary-department-for-each-employee/) | Easy |
 | [1907-count-salary-categories](https://github.com/anurag-works/Leetcode-solutions/tree/main/1907-count-salary-categories/) | Medium |
+| [1965-employees-with-missing-information](https://github.com/anurag-works/Leetcode-solutions/tree/main/1965-employees-with-missing-information/) | Easy |
 | [3220-odd-and-even-transactions](https://github.com/anurag-works/Leetcode-solutions/tree/main/3220-odd-and-even-transactions/) | Medium |
 ## Simulation
 | Problem Name | Difficulty |
